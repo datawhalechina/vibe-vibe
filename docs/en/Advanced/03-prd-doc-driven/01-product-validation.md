@@ -252,6 +252,19 @@ Before writing code, serve users manually first. This validates demand fastest.
 
 For example, if you want to build a food delivery app, start with a WeChat group taking orders. If there are few orders in a week, the app won't have users either.
 
+### Practice: Deliver one poster before building the tool
+
+In a hypothetical exercise, a café is updating its winter menu. Ask the owner how they made the last menu, how long it took, and who checked the price. Use an authorized reference photo and agree on one print-ready poster. Do the first draft manually with a simple image workflow. Build an upload, generation, and download path only if the owner wants to do the next one themselves.
+
+| Behavior | What it tests |
+| --- | --- |
+| The owner supplies an approved photo and a deadline | A concrete task and willingness to supply an input |
+| The draft passes product, price, and size checks | The first deliverable meets the agreed scope |
+| The owner agrees to a quote and actually pays | Evidence of willingness to pay for this delivery |
+| A user opens the page or claims a trial card | Interest in trying the workflow |
+
+The [illustrated workflow in Chinese](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-business-guide.mdx) covers one tool, a small trial, and an explicitly hypothetical order. It is published by the example provider, Ace Data Cloud.
+
 ### Landing page test
 
 Create a simple page describing product features, collecting emails or pre-orders. If no one leaves contact info, demand doesn't exist.
